@@ -1,0 +1,25 @@
+# Backups made by the install scripts (<target>.bak.<timestamp>)
+*.bak.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Logs and temp files
+*.log
+tmp/
+
+# Agents files
+.claude/settings.local.json

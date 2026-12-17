@@ -1,0 +1,6 @@
+# Shared ShellCheck config. Read by the CLI and by editor ShellCheck extensions.
+# Scripts are bash (see shebangs), so tell ShellCheck to check them as bash.
+shell=bash
+
+# Follow sourced files so they are checked too.
+external-sources=true
